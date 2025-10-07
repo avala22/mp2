@@ -116,7 +116,7 @@ export default function ListView() {
       {loading && <div className={styles.panel}>Loading…</div>}
       {error && <div className={styles.error}>{error}</div>}
 
-      <ul className={list.ul} role="list">
+        <ul className={list.ul}>
         {filtered.map((r) => (
           <li key={r.id} className={list.row}>
             <Link to={`/pokemon/${r.id}`} className={list.link}>
