@@ -1,0 +1,67 @@
+/* page bg themed by type */
+.wrap { padding-bottom: 16px; }
+.card {
+  background: var(--panel);
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: 18px;
+  padding: 16px;
+  box-shadow: 0 10px 40px rgba(0,0,0,.25);
+}
+.header { display: grid; grid-template-columns: 1fr auto; gap: 12px; align-items: center; }
+.kicker { color: var(--muted); letter-spacing: .08em; text-transform: uppercase; font-size: 12px; }
+.title { text-transform: capitalize; font-size: 28px; margin: 2px 0 8px; }
+.typeRow { display: flex; gap: 8px; flex-wrap: wrap; }
+.type { font-size: 12px; text-transform: capitalize; padding: 4px 10px; border-radius: 999px; border: 1px solid rgba(255,255,255,.18); background: rgba(255,255,255,.06); }
+.art { filter: drop-shadow(0 6px 24px rgba(0,0,0,.35)); }
+
+.grid { display: grid; gap: 12px; margin-top: 14px; grid-template-columns: repeat(auto-fit,minmax(220px,1fr)); }
+.panel { background: rgba(0,0,0,.15); border: 1px solid rgba(255,255,255,.06); border-radius: 14px; padding: 12px; }
+.panelTitle { font-weight: 700; margin-bottom: 8px; opacity: .9; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { text-transform: capitalize; font-size: 12px; padding: 4px 8px; border-radius: 999px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1); }
+
+.stats { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.stats li { display: flex; align-items: center; justify-content: space-between; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.08); padding: 6px 10px; border-radius: 10px; text-transform: capitalize; }
+
+.navRow { display: flex; justify-content: space-between; margin-top: 16px; }
+.navBtn { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.18); padding: 8px 12px; border-radius: 10px; text-decoration: none; color: inherit; }
+.navBtn:hover { background: rgba(255,255,255,.12); }
+
+/* THEME BACKDROPS (no inline styles) */
+.theme-default { background: radial-gradient(1200px 500px at 50% -100px, rgba(96,165,250,.12), transparent), radial-gradient(900px 400px at 80% -120px, rgba(192,132,252,.12), transparent); }
+.theme-fire { background: radial-gradient(1200px 500px at 50% -100px, rgba(251,146,60,.18), transparent), radial-gradient(900px 400px at 80% -120px, rgba(239,68,68,.18), transparent); }
+.theme-water { background: radial-gradient(1200px 500px at 50% -100px, rgba(59,130,246,.18), transparent), radial-gradient(900px 400px at 80% -120px, rgba(56,189,248,.18), transparent); }
+.theme-grass { background: radial-gradient(1200px 500px at 50% -100px, rgba(34,197,94,.18), transparent), radial-gradient(900px 400px at 80% -120px, rgba(16,185,129,.18), transparent); }
+.theme-electric { background: radial-gradient(1200px 500px at 50% -100px, rgba(250,204,21,.22), transparent); }
+.theme-ice { background: radial-gradient(1200px 500px at 50% -100px, rgba(125,211,252,.22), transparent); }
+.theme-fighting { background: radial-gradient(1200px 500px at 50% -100px, rgba(244,114,182,.18), transparent); }
+.theme-poison { background: radial-gradient(1200px 500px at 50% -100px, rgba(168,85,247,.18), transparent); }
+.theme-ground { background: radial-gradient(1200px 500px at 50% -100px, rgba(234,179,8,.18), transparent); }
+.theme-flying { background: radial-gradient(1200px 500px at 50% -100px, rgba(147,197,253,.18), transparent); }
+.theme-psychic { background: radial-gradient(1200px 500px at 50% -100px, rgba(244,114,182,.22), transparent); }
+.theme-bug { background: radial-gradient(1200px 500px at 50% -100px, rgba(132,204,22,.18), transparent); }
+.theme-rock { background: radial-gradient(1200px 500px at 50% -100px, rgba(250,204,21,.16), transparent); }
+.theme-ghost { background: radial-gradient(1200px 500px at 50% -100px, rgba(99,102,241,.18), transparent); }
+.theme-dragon { background: radial-gradient(1200px 500px at 50% -100px, rgba(59,130,246,.22), transparent); }
+.theme-dark { background: radial-gradient(1200px 500px at 50% -100px, rgba(31,41,55,.4), transparent); }
+.theme-steel { background: radial-gradient(1200px 500px at 50% -100px, rgba(203,213,225,.18), transparent); }
+.theme-fairy { background: radial-gradient(1200px 500px at 50% -100px, rgba(244,114,182,.18), transparent); }
+
+/* optional type-colored badges */
+.badge-fire { background: rgba(239,68,68,.18); border-color: rgba(239,68,68,.35); }
+.badge-water { background: rgba(59,130,246,.18); border-color: rgba(59,130,246,.35); }
+.badge-grass { background: rgba(34,197,94,.18); border-color: rgba(34,197,94,.35); }
+.badge-electric { background: rgba(250,204,21,.22); border-color: rgba(250,204,21,.45); }
+.badge-ice { background: rgba(125,211,252,.22); border-color: rgba(125,211,252,.45); }
+.badge-fighting { background: rgba(244,114,182,.18); border-color: rgba(244,114,182,.35); }
+.badge-poison { background: rgba(168,85,247,.18); border-color: rgba(168,85,247,.35); }
+.badge-ground { background: rgba(234,179,8,.18); border-color: rgba(234,179,8,.35); }
+.badge-flying { background: rgba(147,197,253,.18); border-color: rgba(147,197,253,.35); }
+.badge-psychic { background: rgba(244,114,182,.22); border-color: rgba(244,114,182,.45); }
+.badge-bug { background: rgba(132,204,22,.18); border-color: rgba(132,204,22,.35); }
+.badge-rock { background: rgba(250,204,21,.16); border-color: rgba(250,204,21,.32); }
+.badge-ghost { background: rgba(99,102,241,.18); border-color: rgba(99,102,241,.35); }
+.badge-dragon { background: rgba(59,130,246,.22); border-color: rgba(59,130,246,.45); }
+.badge-dark { background: rgba(31,41,55,.35); border-color: rgba(31,41,55,.55); }
+.badge-steel { background: rgba(203,213,225,.18); border-color: rgba(203,213,225,.45); }
+.badge-fairy { background: rgba(244,114,182,.18); border-color: rgba(244,114,182,.35); }

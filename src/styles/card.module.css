@@ -1,0 +1,9 @@
+.card{background:var(--panel);border:1px solid rgba(255,255,255,.06);border-radius:16px;overflow:hidden;transition:transform .12s ease,border-color .12s ease}
+.card:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.18)}
+.thumbWrap{background:radial-gradient(ellipse at top,rgba(96,165,250,.2),rgba(192,132,252,.12));display:grid;place-items:center;height:140px}
+.thumb{width:120px;height:120px;object-fit:contain;image-rendering:-webkit-optimize-contrast}
+.meta{padding:10px 12px 12px;display:flex;align-items:center;justify-content:space-between}
+.name{font-weight:700;text-transform:capitalize}
+.id{font-size:12px;color:var(--muted)}
+.typeRow{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.type{font-size:11px;padding:3px 8px;border-radius:999px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04);text-transform:capitalize}

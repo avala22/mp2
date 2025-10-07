@@ -1,0 +1,13 @@
+.wrap { text-align: center; }
+.title { font-size: 28px; margin: 6px 0 6px; }
+.subtitle { color: var(--muted); margin: 0 0 18px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(240px,1fr)); gap: 16px; margin-top: 12px; }
+.card {
+  display: grid; place-items: center; gap: 8px; padding: 22px;
+  border-radius: 16px; background: var(--panel); border: 1px solid rgba(255,255,255,.06);
+  text-decoration: none; color: inherit; transition: transform .12s ease, border-color .12s ease, background .12s ease;
+}
+.card:hover { transform: translateY(-2px); border-color: rgba(255,255,255,.18); background: rgba(17,24,39,.9); }
+.emoji { font-size: 34px; }
+.label { font-size: 18px; font-weight: 700; }
+.desc { color: var(--muted); font-size: 13px; }

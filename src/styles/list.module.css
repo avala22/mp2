@@ -1,0 +1,10 @@
+.ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.row { border: 1px solid rgba(255,255,255,.06); border-radius: 12px; background: var(--panel); }
+.link {
+  display: grid; grid-template-columns: 52px 1fr auto; align-items: center;
+  gap: 12px; padding: 10px 12px; text-decoration: none; color: inherit;
+}
+.link:hover { background: rgba(255,255,255,0.02); }
+.thumb { image-rendering: -webkit-optimize-contrast; }
+.name { text-transform: capitalize; font-weight: 700; }
+.meta { color: var(--muted); font-size: 12px; }
